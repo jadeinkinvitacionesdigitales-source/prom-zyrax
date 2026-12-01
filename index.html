@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prom Zyrax · Noche de Graduación 2026</title>
+<meta name="description" content="Prom Zyrax. Sábado 19 de diciembre de 2026, 9:00 p. m. · Great Room 1 · Vestimenta formal.">
+<link rel="canonical" href="https://jadeinkinvitacionesdigitales-source.github.io/prom-zyrax/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Prom Zyrax · Noche de Graduación 2026">
+<meta property="og:description" content="Una noche en el bosque encantado. 19 de diciembre · 9:00 p. m. · Great Room 1.">
+<meta property="og:url" content="https://jadeinkinvitacionesdigitales-source.github.io/prom-zyrax/">
+<meta property="og:image" content="https://jadeinkinvitacionesdigitales-source.github.io/prom-zyrax/vista-previa.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prom Zyrax sobre un paisaje dorado con dragones">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Prom Zyrax · Noche de Graduación 2026">
+<meta name="twitter:description" content="19 de diciembre · 9:00 p. m. · Great Room 1.">
+<meta name="twitter:image" content="https://jadeinkinvitacionesdigitales-source.github.io/prom-zyrax/vista-previa.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Great+Vibes&amp;display=swap">
+<link rel="stylesheet" href="estilo.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<div id="stars" aria-hidden="true"></div>
+<section class="scene intro" id="intro" aria-label="Sobre de la invitación">
+  <video id="opening-video" src="apertura.mp4" poster="apertura-poster.webp" preload="metadata" muted playsinline aria-hidden="true"></video>
+  <div class="intro-controls">
+    <button id="open" class="pill" aria-label="Abrir invitación">Toca para abrir</button>
+    <button id="skip" class="pill secondary" hidden>Ver invitación</button>
+  </div>
+</section>
+<main id="invitation" hidden>
+  <audio id="music" src="musica-bosque.mp3" preload="none" loop></audio>
+  <button id="music-toggle" type="button" class="pill secondary music-toggle" aria-pressed="false">Activar música</button>
+  <header class="scene hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Prom</p>
+      <h1 tabindex="-1"><img src="logo.webp" alt="Zyrax"></h1>
+      <p class="script">Noche de Graduación</p>
+      <p class="eyebrow rule">Promoción 2026</p>
+    </div>
+  </header>
+  <section class="scene welcome">
+    <div class="welcome-copy">
+      <h2>Bienvenidos</h2><span class="ornament" aria-hidden="true">✦</span>
+      <p class="message">Cerramos una etapa llena de aprendizajes, retos y memorias inolvidables. Queremos celebrarlo contigo en una noche mágica, en un bosque encantado.</p>
+    </div>
+  </section>
+  <section class="scene details">
+    <div class="panel">
+      <h2>Detalles del evento</h2><span class="ornament" aria-hidden="true">✦</span>
+      <dl><div><dt>Fecha</dt><dd>Sábado 19 de diciembre de 2026</dd></div><div><dt>Hora</dt><dd>9:00 p. m.</dd></div><div><dt>Salón</dt><dd>Great Room 1</dd></div><div><dt>Temática</dt><dd>Bosque encantado y dragones</dd></div><div><dt>Vestimenta</dt><dd>Formal</dd></div></dl>
+    </div>
+  </section>
+  <section class="scene location" id="ubicacion" aria-labelledby="location-title">
+    <div class="panel location-panel">
+      <svg class="map-pin" viewBox="0 0 64 64" width="62" height="62" aria-hidden="true"><path d="M32 57S13 38 13 25a19 19 0 1 1 38 0c0 13-19 32-19 32Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="32" cy="25" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+      <h2 id="location-title">Ubicación</h2>
+      <p class="script">Cómo llegar</p>
+      <p class="venue">Great Room 1</p>
+      <div class="actions"><a class="pill secondary" href="https://www.google.com/maps/search/?api=1&amp;query=W%20Panama%20Great%20Room" target="_blank" rel="noopener noreferrer">Google Maps</a><a class="pill secondary" href="https://www.waze.com/ul?q=W%20Panama&amp;navigate=yes" target="_blank" rel="noopener noreferrer">Waze</a></div>
+    </div>
+  </section>
+  <section class="scene countdown">
+    <div class="panel">
+      <h2>Cuenta regresiva</h2><p class="script">Para la gran noche</p>
+      <div class="clock" aria-label="Tiempo restante"><div><strong id="days">00</strong>Días</div><div><strong id="hours">00</strong>Horas</div><div><strong id="minutes">00</strong>Min</div><div><strong id="seconds">00</strong>Seg</div></div>
+      <p id="clock-message">Acompáñanos en esta celebración.</p>
+      <a class="pill" href="prom-zyrax.ics" download="prom-zyrax.ics">Agregar al calendario</a>
+    </div>
+  </section>
+  <section class="scene attire">
+    <h2>Código de vestimenta</h2><p class="script">Formal</p><p>Vestimenta elegante de noche.</p>
+    <img src="pareja.webp" alt="Look sugerido de gala con traje negro y vestido largo">
+  </section>
+  <section class="scene gallery" id="galeria" tabindex="-1">
+    <div class="panel"><h2>Galería de fotos</h2><span class="ornament" aria-hidden="true">✦</span>
+      <p id="album-status">Las fotos de Prom Zyrax aparecerán aquí cuando estén disponibles.</p>
+      <div id="photos" class="photos" hidden></div>
+      <a id="album-link" class="pill" hidden rel="noopener noreferrer" target="_blank">Abrir álbum</a>
+      <img id="qr" class="qr" src="qr-galeria.png" alt="Código QR para acceder a la galería de Prom Zyrax">
+      <p class="caption">Escanea para abrir la galería desde otro dispositivo.</p>
+    </div>
+  </section>
+  <section class="scene rsvp">
+    <div class="panel"><h2>Confirma tu asistencia</h2><span class="ornament" aria-hidden="true">✦</span>
+      <p>Tu presencia hará esta noche aún más especial.</p>
+      <form id="rsvp"><label for="guest">Nombre completo</label><input id="guest" name="guest" autocomplete="name" required maxlength="120">
+      <fieldset><legend>¿Nos acompañas?</legend><div class="choices"><label><input type="radio" name="answer" value="Sí, asistiré" required> Sí, asistiré</label><label><input type="radio" name="answer" value="No podré asistir"> No podré asistir</label></div></fieldset>
+      <button id="confirm" type="submit" class="pill">Confirmar por WhatsApp</button><p class="caption" id="rsvp-status" role="status"></p></form>
+    </div>
+  </section>
+</main>
+<noscript>Prom Zyrax · 19 de diciembre de 2026 · 9:00 p. m. · Great Room 1 · Formal. Activa JavaScript para abrir el sobre.</noscript>
+</body>
+</html>
+
