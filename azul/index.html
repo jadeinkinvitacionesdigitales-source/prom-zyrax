@@ -242,7 +242,7 @@ h2{font-family:var(--display);font-weight:600;font-size:clamp(1.45rem,5.1vw,2.25
 
 .pill{font-family:var(--display);font-size:1rem;letter-spacing:.025em}
 
-.intro{width:100%;height:100svh;min-height:0;padding:0;margin:0;background:#081a13 url(../apertura-poster.webp) center/cover no-repeat;box-shadow:none}
+.intro{width:100%;height:100svh;min-height:0;padding:0;margin:0;background:#081a13 url(sobre-azul.webp) center/cover no-repeat;box-shadow:none}
 
 .intro::before{z-index:0;background:linear-gradient(transparent 57%,#06100c26 75%,#06100cbf)}
 
@@ -280,7 +280,7 @@ body:has(.intro:not([hidden])) #stars{width:100%}
 
 @media(min-aspect-ratio:4/5){
 
-  .intro{background-image:linear-gradient(#08221855,#06190e66),url(../apertura-poster.webp)}
+  .intro{background-image:linear-gradient(#08221855,#06190e66),url(sobre-azul.webp)}
 
   #opening-video{object-fit:contain;mask-image:linear-gradient(90deg,transparent 0%,#000 8%,#000 92%,transparent 100%);width:min(100%,56.25svh);left:50%;transform:translateX(-50%)}
 
@@ -341,6 +341,9 @@ main{box-shadow:0 0 90px #020a19;background:#071a30}
 .edge-dragon--right{top:-.25rem;right:-8%;transform:scaleX(-1)}
 .edge-dragon--left{left:-8%;bottom:-2%;z-index:2}
 .gallery .edge-dragon--left{top:0;bottom:auto;left:-13%;width:clamp(132px,35%,224px);height:100%;object-fit:fill;z-index:2}
+/* Apertura azul de borde a borde. */
+.intro #opening-video{inset:0;width:100%;height:100%;object-fit:cover;object-position:center;transform:none;mask:none;filter:none}
+.intro{height:100svh;width:100%;background:#071a30 url(sobre-azul.webp) center/cover no-repeat}
 </style>
 
 
@@ -353,7 +356,7 @@ main{box-shadow:0 0 90px #020a19;background:#071a30}
 
 <section class="scene intro" id="intro" aria-label="Sobre de la invitación">
 
-  <video id="opening-video" src="../apertura.mp4" poster="../apertura-poster.webp" preload="metadata" muted playsinline aria-hidden="true"></video>
+  <video id="opening-video" src="apertura-azul.mp4" poster="sobre-azul.webp" preload="metadata" muted playsinline aria-hidden="true"></video>
 
   <div class="intro-controls">
 
