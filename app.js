@@ -1,6 +1,5 @@
 const eventTime = Date.parse("2026-12-19T21:00:00-05:00");
 const albumUrl = "";
-const whatsappNumber = "";
 const photos = [];
 const byId = id => document.getElementById(id);
 const intro = byId("intro");
@@ -107,21 +106,3 @@ if (photos.length) {
     byId("photos").append(link);
   });
 }
-
-if (!whatsappNumber) {
-  byId("confirm").disabled = true;
-  byId("rsvp-status").textContent = "Confirmación por WhatsApp pendiente de habilitar.";
-}
-byId("rsvp").addEventListener("submit", event => {
-  event.preventDefault();
-  if (!whatsappNumber) return;
-  const form = new FormData(event.currentTarget);
-  const guest = String(form.get("guest")).trim();
-  if (!guest) {
-    byId("rsvp-status").textContent = "Escribe tu nombre completo.";
-    byId("guest").focus();
-    return;
-  }
-  const message = "Hola, soy " + guest + ". Prom Zyrax: " + form.get("answer") + ".";
-  location.href = "https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent(message);
-});
